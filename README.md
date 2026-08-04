@@ -23,6 +23,7 @@ sensors  ──►  perception  ──►  fusion  ──►  decision
 | **[text_summarization_LLM](https://github.com/jomonpm/text_summarization_LLM)** | Local summarization with Mistral via Ollama. Implements `stuff`, `map_reduce` (with recursive collapse) and `refine` as hand-written LCEL chains, plus a `--compare` mode that benchmarks all three on the same chunks. |
 | **[sentics_clustering](https://github.com/jomonpm/sentics_clustering)** | Multi-sensor object fusion over unframed detection streams — no two sensors ever share a timestamp, so the fusion has to associate across time as well as space. Standard library only, with unit tests. |
 | **[AI-based-ad-implant-in-videos](https://github.com/jomonpm/AI-based-ad-implant-in-videos)** | Splits video into scenes, classifies each as static or zooming, and finds surfaces where an advertisement can be placed convincingly. OpenCV. |
+| **[Unet_aws_training](https://github.com/jomonpm/Unet_aws_training)** | U-Net semantic segmentation written from scratch in Keras and trained on AWS — Dice loss for imbalanced masks, pure-TensorFlow Dice/IoU metrics, and a serialisable custom resize layer so the model actually reloads at inference time. |
 | **[Analogue-display-recognition-system](https://github.com/jomonpm/Analogue-display-recognition-system)** | Reads analogue gauges from a camera feed using the TensorFlow Object Detection API — turning dials that were never meant to be digital into numbers. |
 | **[ros-2023-thd](https://github.com/jomonpm/ros-2023-thd)** | Dockerised ROS workspace used for the robotics course at THD. |
 
@@ -37,6 +38,7 @@ sensors  ──►  perception  ──►  fusion  ──►  decision
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=flat&logo=ros&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 <!--
