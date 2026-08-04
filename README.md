@@ -24,7 +24,6 @@ sensors  ──►  perception  ──►  fusion  ──►  decision
 | **[sentics_clustering](https://github.com/jomonpm/sentics_clustering)** | Multi-sensor object fusion over unframed detection streams — no two sensors ever share a timestamp, so the fusion has to associate across time as well as space. Standard library only, with unit tests. |
 | **[AI-based-ad-implant-in-videos](https://github.com/jomonpm/AI-based-ad-implant-in-videos)** | Splits video into scenes, classifies each as static or zooming, and finds surfaces where an advertisement can be placed convincingly. OpenCV. |
 | **[Analogue-display-recognition-system](https://github.com/jomonpm/Analogue-display-recognition-system)** | Reads analogue gauges from a camera feed using the TensorFlow Object Detection API — turning dials that were never meant to be digital into numbers. |
-| **[Unet_aws_training](https://github.com/jomonpm/Unet_aws_training)** | U-Net semantic segmentation trained on AWS: custom Dice/IoU metrics, checkpointing and LR scheduling in TensorFlow/Keras. |
 | **[ros-2023-thd](https://github.com/jomonpm/ros-2023-thd)** | Dockerised ROS workspace used for the robotics course at THD. |
 
 ### Tools I reach for
@@ -38,7 +37,6 @@ sensors  ──►  perception  ──►  fusion  ──►  decision
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=flat&logo=ros&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 <!--
