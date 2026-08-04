@@ -41,16 +41,6 @@ sensors  ──►  perception  ──►  fusion  ──►  decision
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-<!--
-  ── FILL THESE IN ─────────────────────────────────────────────────────────
-  Uncomment the block below once you've replaced the placeholders. I left it
-  hidden rather than publish contact details you hadn't asked me to publish.
-
 ### Get in touch
 
-- LinkedIn: https://linkedin.com/in/YOUR-HANDLE
-- Email: your.address@example.com
-- Currently looking for: <working student / thesis / graduate roles in perception & robotics, from MONTH YEAR>
-
-  ──────────────────────────────────────────────────────────────────────────
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jomon-pulucheril-monachan-33a549204/)
